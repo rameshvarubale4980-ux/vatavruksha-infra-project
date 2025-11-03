@@ -1,2 +1,2 @@
-# vatavruksha-infra-project
+# infra-project
 
